@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460">
+<rect width="880" height="460" rx="24" fill="#0a1633"/>
+<text x="48" y="52" font-family="sans-serif" font-size="26" font-weight="bold" fill="#eff6ff">Python Essencial — exercícios por nível</text>
+<text x="48" y="80" font-family="sans-serif" font-size="15" fill="#bfdbfe">12 exercícios de completar lacunas · primeiros programas guiados</text>
+<line x1="56" y1="390" x2="840" y2="390" stroke="#38bdf8" stroke-width="2"/>
+<rect x="170" y="100" width="130" height="290" rx="16" fill="#38bdf8"/>
+<text x="235" y="86" text-anchor="middle" font-size="30" font-weight="bold" fill="#eff6ff">4</text>
+<text x="235" y="418" text-anchor="middle" font-size="15" fill="#bfdbfe">nível 1</text>
+<rect x="400" y="100" width="130" height="290" rx="16" fill="#2563eb"/>
+<text x="465" y="86" text-anchor="middle" font-size="30" font-weight="bold" fill="#eff6ff">4</text>
+<text x="465" y="418" text-anchor="middle" font-size="15" fill="#bfdbfe">nível 2</text>
+<rect x="630" y="100" width="130" height="290" rx="16" fill="#facc15"/>
+<text x="695" y="86" text-anchor="middle" font-size="30" font-weight="bold" fill="#eff6ff">4</text>
+<text x="695" y="418" text-anchor="middle" font-size="15" fill="#bfdbfe">nível 3</text>
+</svg>
